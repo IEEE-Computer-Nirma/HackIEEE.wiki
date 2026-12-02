@@ -7,7 +7,7 @@ Welcome to the **HackIEEE 2027** engineering and architecture wiki for the **IEE
 - **[Project Overview & Significance](Project-Overview-and-Significance)** — What we are building, why HackIEEE 2027 matters, and core technical goals.
 - **[Registration System Architecture](Registration-System-Architecture)** — Everything completed in the 5-step registration portal, ID cipher generation, feature flags, Cypher timer, and transactional emails.
 - **[Participant Portal & Team Formation](Participant-Portal-and-Team-Formation)** — Complete blueprint for Email/Password + OAuth JWT login, password recovery, Nodemailer SMTP, Upstash Redis caching, and atomic team creation/invites.
-- **[Admin Dashboard Blueprint](../admin-dashboard-plan.md)** — Live organizer analytics, search, and multi-format export suite (`/admin`).
+- **[Admin Dashboard Blueprint](https://github.com/IEEE-Computer-Nirma/HackIEEE/blob/main/docs/admin-dashboard-plan.md)** — Live organizer analytics, search, and multi-format export suite (`/admin`).
 
 ---
 
